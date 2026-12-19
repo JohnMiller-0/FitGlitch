@@ -16,7 +16,6 @@ import { DailySummary } from '../daily-summary/daily-summary';
 
 import { AuthenticationService } from '../../services/authentication';
 import { Router } from '@angular/router';
-import { Macros } from '../macros/macros';
 
 /**
  * @component HomeComponent
@@ -37,8 +36,7 @@ import { Macros } from '../macros/macros';
     MealsComponent,
     WorkoutsComponent,
     WeightsComponent,
-    DailySummary,
-    Macros
+    DailySummary
   ],
   templateUrl: './home.component.html',
   styleUrls: ['./home.component.css']
