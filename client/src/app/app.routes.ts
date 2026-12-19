@@ -12,8 +12,6 @@ import { EditWorkoutComponent } from './Edit-Forms/edit-workout/edit-workout';
 import { AddWorkoutComponent } from './Add-Forms/add-workout/add-workout';
 import { DailyStats } from './Dashboard/daily-stats/daily-stats';
 import { HomeComponent } from './Dashboard/home/home.component';
-import { Macros } from './Dashboard/macros/macros';
-
 
 export const routes: Routes = [
     { path: 'login', component: LoginComponent},
@@ -28,6 +26,5 @@ export const routes: Routes = [
     { path: 'edit-workout', component: EditWorkoutComponent },
     { path: 'add-workout', component: AddWorkoutComponent },
     { path: 'daily-stats', component: DailyStats},
-    { path: 'macros', component: Macros},
     { path: '', component: HomeComponent}
 ];
