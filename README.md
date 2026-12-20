@@ -1,4 +1,4 @@
-## FitGlitch
+# FitGlitch
 
 FitGlitch is a full-stack fitness tracking web application designed to help users log daily meals, workouts, and weigh-ins while monitoring caloric progress toward weight goals. Originally developed as an Android app, it was enhanced and migrated to a web-based platform for the SNHU CS-499 Capstone project.
 
@@ -10,11 +10,18 @@ Backend: [Hosted on Render](https://fitglitch.onrender.com/)
 
 Database: MongoDB Atlas
 
-All components are hosted for free on the above platforms enabling the FitGlitch Web Application to be accessible in any browser.
+All components are hosted for free on the platforms above, making the FitGlitch web application accessible in any browser.
+
+##Highlights
+- MEAN stack web application
+- RESTful API endpoints
+- Authentication-protected routes
+- Persistent user-specific data
+- Modular homepage
 
 ## Project Purpose
 
-The goal of FitGlitch is to create a secure, scalable fitness tracker with persistent user data, JWT-based authentication, and a modular codebase that’s easy to extend. It supports viewing progress, daily stats, and editing entries for meals, workouts, and weights.
+FitGlitch aims to create a secure, scalable fitness tracker with persistent user data, JWT-based authentication, and a modular codebase that’s easy to extend. It supports viewing progress, daily stats, and editing entries for meals, workouts, and weights.
 
 ## Tech Stack
 
